@@ -1,189 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Study Planner Dashboard</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Study Planner</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header class="top-header">
-        <div class="logo">
-            <span class="cat-logo">🐱</span>
-            <div>
-                <h1>Study Planner</h1>
-                <p>Plan · Study · Achieve</p>
-            </div>
-        </div>
-        <nav class="top-nav">
-            <a href="#" class="active">⌂ Dashboard</a>
-            <a href="#">☷ My Tasks</a>
-            <a href="#">▦ Calendar</a>
-            <a href="#">▤ Notes</a>
-        </nav>
-        <input type="text" placeholder="⌕  Search anything..." class="search">
-        <span class="small-cat">🐱</span>
-    </header>
-    <div class="page">
-        <aside class="sidebar">
-            <nav class="side-nav">
-                <a href="#" class="selected">⌂ &nbsp; Dashboard</a>
-                <a href="#">☷ &nbsp; My Tasks</a>
-                <a href="#">▦ &nbsp; Calendar</a>
-                <a href="#">▤ &nbsp; Notes</a>
-                <a href="#">⚙ &nbsp; Settings</a>
-            </nav>
-            <div class="sidebar-bottom">
-                <div class="sleeping-cat">🐱💤</div>
-                <p>Small steps</p>
-                <p>Big dreams</p>
-                <span>♡</span>
-            </div>
-        </aside>
-        <main class="dashboard">
-            <div class="content">
-                <section class="left-column">
-                    <div class="welcome card">
-                        <div class="welcome-cat">🐱📖</div>
-                        <div>
-                            <h2>Good morning, Fatima!</h2>
-                            <p>Let's make today productive. ♡</p>
-                        </div>
-                        <span class="sun">☼</span>
-                    </div>
-                    <div class="statistics">
-                        <div class="stat-card card">
-                            <span class="stat-icon">☷</span>
-                            <div>
-                                <p>Tasks today</p>
-                                <h2>4</h2>
-                            </div>
-                        </div>
-                        <div class="stat-card card">
-                            <span class="stat-icon">✓</span>
-                            <div>
-                                <p>Completed</p>
-                                <h2>1</h2>
-                            </div>
-                        </div>
-                        <div class="stat-card card">
-                            <span class="stat-icon">◷</span>
-                            <div>
-                                <p>Study time</p>
-                                <h2>3h</h2>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="tasks card">
-                        <div class="section-heading">
-                            <h2>Today's tasks</h2>
-                            <button>＋ Add task</button>
-                        </div>
-                        <div class="task-row">
-                            <input type="checkbox" checked>
-                            <strong>Math</strong>
-                            <p>— Exercise 3</p>
-                            <span class="priority high">High</span>
-                        </div>
-                        <div class="task-row">
-                            <input type="checkbox">
-                            <strong>English</strong>
-                            <p>— Read chapter 2</p>
-                            <span class="priority medium">Medium</span>
-                        </div>
-                        <div class="task-row">
-                            <input type="checkbox">
-                            <strong>Project</strong>
-                            <p>— Finish the design</p>
-                            <span class="priority high">High</span>
-                        </div>
-                        <div class="task-row">
-                            <input type="checkbox">
-                            <strong>Science</strong>
-                            <p>— Revision</p>
-                            <span class="priority low">Low</span>
-                        </div>
-                    </div>
-                    <div class="activity card">
-                        <div class="activity-heading">
-                            <h2>Weekly study activity</h2>
-                            <p>12.5 hours total</p>
-                        </div>
-                        <div class="chart">
-                            <div class="day">
-                                <div class="bar dark-bar monday"></div>
-                                <p>Mon</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar tuesday"></div>
-                                <p>Tue</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar wednesday"></div>
-                                <p>Wed</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar dark-bar thursday"></div>
-                                <p>Thu</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar friday"></div>
-                                <p>Fri</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar saturday"></div>
-                                <p>Sat</p>
-                            </div>
-                            <div class="day">
-                                <div class="bar sunday"></div>
-                                <p>Sun</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                <section class="right-column">
-                    <div class="date-card card">
-                        <h3>▦ &nbsp; Monday, October 12</h3>
-                        <div class="progress-text">
-                            <p>Your progress</p>
-                            <strong>65%</strong>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-value"></div>
-                        </div>
-                    </div>
-                    <div class="goal card">
-                        <h2>◎ Weekly goal</h2>
-                        <div class="goal-content">
-                            <div class="circle">
-                                <strong>65%</strong>
-                            </div>
-                            <div>
-                                <h3>13 / 20 hours</h3>
-                                <p>Keep going! You're almost there.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="upcoming card">
-                        <h2>Upcoming</h2>
-                        <div class="upcoming-task">
-                            <span>◷</span>
-                            <strong>Biology revision</strong>
-                            <small>2:00 PM</small>
-                        </div>
-                    </div>
-                    <div class="break-card">
-                        <div class="break-cat">🐱💤</div>
-                        <div>
-                            <h2>Take a break!</h2>
-                            <p>You're doing great.</p>
-                            <p>Rest matters too. ♡</p>
-                        </div>
-                    </div>
-                </section>
-            </div>
-        </main>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-star">✦</span> Study Planner</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="notes.html">Notes</a>
+        <a href="settings.html">Settings</a>
+      </nav>
     </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-title">
+      <p class="eyebrow">Your study space</p>
+      <h1>Dashboard</h1>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow light">A little progress every day</p>
+        <h2>Make space for your best ideas.</h2>
+        <p class="hero-sub">Plan your study time, keep your tasks in order, and celebrate every small win.</p>
+        <a href="tasks.html" class="btn">Explore my tasks →</a>
+      </div>
+      <div class="hero-image">
+        <!-- Mets ton image dans images/study.jpg -->
+        <img src="images/study.jpg" alt="Hand writing in a notebook next to a cup">
+        <span class="badge">Study • Focus • Grow</span>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <article class="stat stat-blue">
+        <span class="stat-icon">☰</span>
+        <p class="stat-label">Total tasks</p>
+        <p class="stat-value">4</p>
+      </article>
+      <article class="stat stat-orange">
+        <span class="stat-icon">✓</span>
+        <p class="stat-label">Completed tasks</p>
+        <p class="stat-value">1</p>
+      </article>
+      <article class="stat stat-purple">
+        <span class="stat-icon">◔</span>
+        <p class="stat-label">Upcoming tasks</p>
+        <p class="stat-value">2</p>
+      </article>
+    </section>
+
+    <!-- PROGRESS -->
+    <section class="card progress-card">
+      <div class="progress-head">
+        <div>
+          <p class="eyebrow">Keep going</p>
+          <h2>Your progress</h2>
+        </div>
+        <span class="progress-percent">25%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+      <p class="muted">1 out of 4 tasks completed.</p>
+    </section>
+
+    <!-- RECENT TASKS -->
+    <section class="card tasks-card">
+      <div class="tasks-head">
+        <h2>Recent tasks</h2>
+        <a href="tasks.html" class="see-all">See all →</a>
+      </div>
+
+      <ul class="task-list">
+        <li class="task">
+          <div>
+            <h3>Revise HTML</h3>
+            <p class="muted">Web Development · Due 2026-12-20</p>
+          </div>
+          <span class="status todo">To do</span>
+        </li>
+        <li class="task">
+          <div>
+            <h3>Practise PHP functions</h3>
+            <p class="muted">PHP · Due 2026-12-22</p>
+          </div>
+          <span class="status done">Completed</span>
+        </li>
+        <li class="task">
+          <div>
+            <h3>Prepare CSS exercise</h3>
+            <p class="muted">Web Development · Due 2026-12-26</p>
+          </div>
+          <span class="status todo">To do</span>
+        </li>
+        <li class="task">
+          <div>
+            <h3>uydugaz</h3>
+            <p class="muted">Web Development · Due 2026-12-12</p>
+          </div>
+          <span class="status late">Overdue</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Study Planner</div>
+  </footer>
+
 </body>
 </html>
